@@ -1,0 +1,1520 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>755+ Java Full Stack Interview Questions — Complete List</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        -webkit-tap-highlight-color: transparent;
+      }
+      body {
+        font-family:
+          "Inter",
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background: #f8fafc;
+      }
+      .num {
+        font-family: "JetBrains Mono", monospace;
+      }
+      details > summary {
+        list-style: none;
+      }
+      details > summary::-webkit-details-marker {
+        display: none;
+      }
+      details[open] .chevron {
+        transform: rotate(90deg);
+      }
+      .chevron {
+        transition: transform 0.2s ease;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 110px;
+      }
+      @media (max-width: 640px) {
+        html {
+          scroll-padding-top: 130px;
+        }
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+
+      /* Hide scrollbar on the chip bar (mobile) */
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+
+      /* Color badge utilities — used dynamically via badge-{color} */
+      .badge-blue {
+        background: #dbeafe;
+        color: #1e40af;
+      }
+      .badge-green {
+        background: #dcfce7;
+        color: #166534;
+      }
+      .badge-purple {
+        background: #f3e8ff;
+        color: #6b21a8;
+      }
+      .badge-indigo {
+        background: #e0e7ff;
+        color: #3730a3;
+      }
+      .badge-teal {
+        background: #ccfbf1;
+        color: #115e59;
+      }
+      .badge-orange {
+        background: #ffedd5;
+        color: #9a3412;
+      }
+      .badge-amber {
+        background: #fef3c7;
+        color: #92400e;
+      }
+      .badge-red {
+        background: #fee2e2;
+        color: #991b1b;
+      }
+      .badge-pink {
+        background: #fce7f3;
+        color: #9d174d;
+      }
+      .badge-fuchsia {
+        background: #fae8ff;
+        color: #86198f;
+      }
+      .badge-rose {
+        background: #ffe4e6;
+        color: #9f1239;
+      }
+      .badge-violet {
+        background: #ede9fe;
+        color: #5b21b6;
+      }
+      .badge-yellow {
+        background: #fef9c3;
+        color: #854d0e;
+      }
+      .badge-cyan {
+        background: #cffafe;
+        color: #155e75;
+      }
+      .badge-sky {
+        background: #e0f2fe;
+        color: #075985;
+      }
+      .badge-emerald {
+        background: #d1fae5;
+        color: #065f46;
+      }
+      .badge-lime {
+        background: #ecfccb;
+        color: #3f6212;
+      }
+      .badge-slate {
+        background: #e2e8f0;
+        color: #334155;
+      }
+
+      .question-row:hover {
+        background: #f8fafc;
+      }
+
+      .section-chip {
+        transition: all 0.15s ease;
+      }
+      .section-chip:hover {
+        transform: translateY(-1px);
+      }
+      .section-chip.active {
+        box-shadow: 0 0 0 2px #3b82f6;
+        border-color: #3b82f6;
+      }
+    </style>
+  </head>
+  <body class="text-slate-900 antialiased">
+    <!-- ============ HEADER ============ -->
+    <header class="bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-3 sm:px-4 py-4 sm:py-6">
+        <div
+          class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3"
+        >
+          <div class="min-w-0">
+            <p
+              class="text-[10px] sm:text-xs font-semibold text-blue-600 uppercase tracking-widest"
+            >
+              Java Full Stack · Senior Interview Prep
+            </p>
+            <h1
+              class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-extrabold text-slate-900 mt-1 leading-tight"
+            >
+              755 Questions
+              <span class="text-slate-300 font-normal">+</span>
+              <span class="text-blue-600">38 Bonus</span>
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-600 mt-1">
+              23 sections · Core Java, Spring, Microservices, Kafka, System
+              Design, React, SQL, AWS, Node.js & more
+            </p>
+          </div>
+          <div class="flex items-center gap-3 sm:gap-5">
+            <div class="text-center">
+              <p
+                id="visibleCount"
+                class="text-lg sm:text-2xl font-extrabold text-blue-600 leading-none"
+              >
+                793
+              </p>
+              <p
+                class="text-[9px] sm:text-[10px] uppercase text-slate-500 font-semibold tracking-wider mt-1"
+              >
+                Showing
+              </p>
+            </div>
+            <div class="w-px h-9 sm:h-10 bg-slate-200"></div>
+            <div class="text-center">
+              <p
+                class="text-lg sm:text-2xl font-extrabold text-slate-800 leading-none"
+              >
+                755
+              </p>
+              <p
+                class="text-[9px] sm:text-[10px] uppercase text-slate-500 font-semibold tracking-wider mt-1"
+              >
+                Original
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ STICKY SEARCH BAR ============ -->
+    <div
+      class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm"
+    >
+      <div class="max-w-7xl mx-auto px-3 sm:px-4 py-2 sm:py-3">
+        <div class="flex flex-col sm:flex-row gap-2">
+          <div class="relative flex-1">
+            <svg
+              class="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400 pointer-events-none"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"
+              />
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Search 793 questions…"
+              autocomplete="off"
+              class="w-full pl-9 pr-3 py-2 rounded-lg border border-slate-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white"
+            />
+          </div>
+          <div class="flex gap-2">
+            <select
+              id="sectionFilter"
+              class="flex-1 sm:flex-initial px-2.5 py-2 rounded-lg border border-slate-300 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none text-sm bg-white min-w-0"
+            >
+              <option value="">All sections</option>
+            </select>
+            <button
+              id="toggleAll"
+              class="px-3 py-2 rounded-lg bg-slate-100 hover:bg-slate-200 active:bg-slate-300 text-slate-700 text-xs sm:text-sm font-medium shrink-0 transition"
+            >
+              Expand
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ SECTION CHIPS ============ -->
+    <nav class="max-w-7xl mx-auto px-3 sm:px-4 pt-3 sm:pt-5">
+      <div
+        id="sectionChips"
+        class="flex flex-nowrap sm:flex-wrap gap-1.5 sm:gap-2 overflow-x-auto sm:overflow-visible no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0 pb-2 sm:pb-0"
+      ></div>
+    </nav>
+
+    <!-- ============ SECTIONS CONTAINER ============ -->
+    <main class="max-w-7xl mx-auto px-3 sm:px-4 py-4 sm:py-6">
+      <div id="sectionsContainer" class="space-y-2.5 sm:space-y-3"></div>
+
+      <div id="noResults" class="hidden text-center py-16 sm:py-24">
+        <svg
+          class="mx-auto h-12 w-12 sm:h-16 sm:w-16 text-slate-300 mb-3"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"
+          />
+        </svg>
+        <p class="text-slate-600 font-semibold text-sm sm:text-base">
+          No questions match your search
+        </p>
+        <p class="text-slate-400 text-xs sm:text-sm mt-1">
+          Try a different keyword or clear the filters.
+        </p>
+        <button
+          onclick="resetSearch()"
+          class="mt-4 px-4 py-2 rounded-lg bg-blue-600 text-white text-sm font-medium hover:bg-blue-700 transition"
+        >
+          Reset search
+        </button>
+      </div>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="border-t border-slate-200 bg-white mt-6 sm:mt-10">
+      <div class="max-w-7xl mx-auto px-4 py-5 sm:py-7 text-center">
+        <p class="text-xs sm:text-sm text-slate-500">
+          <span class="font-semibold text-slate-700">793 questions</span> across
+          23 sections — built for senior Java Full Stack interview prep
+        </p>
+        <p class="text-[10px] sm:text-xs text-slate-400 mt-1">
+          Press
+          <kbd
+            class="px-1.5 py-0.5 bg-slate-100 border border-slate-300 rounded text-[10px] font-mono"
+            >/</kbd
+          >
+          to focus search · All questions are renderable in a single page
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      // ==================================================
+      // DATA — ALL 755 ORIGINAL + 38 BONUS QUESTIONS
+      // ==================================================
+      const SECTIONS = [
+        {
+          id: 1,
+          title: "Core Java and Java 8–25",
+          start: 1,
+          color: "blue",
+          questions: [
+            "What is Java, and why is it platform independent?",
+            "JDK vs JRE vs JVM — what is the difference?",
+            "Explain the flow from .java file to program execution.",
+            "What are primitive and reference data types?",
+            "What is the difference between == and equals()?",
+            "Why must equals() and hashCode() be overridden together?",
+            "What is immutability? How do you create an immutable class?",
+            "String vs StringBuilder vs StringBuffer?",
+            "Why is String immutable in Java?",
+            "What is the String pool?",
+            "What is the difference between final, finally and finalize()?",
+            "What is a constructor? Can it be overloaded?",
+            "Constructor vs method?",
+            "What is method overloading?",
+            "What is method overriding?",
+            "Overloading vs overriding?",
+            "What is encapsulation?",
+            "What is abstraction?",
+            "Abstract class vs interface?",
+            "Can an interface have default and static methods?",
+            "What is a marker interface?",
+            "What are access modifiers in Java?",
+            "What is static in Java?",
+            "Static block vs instance initializer vs constructor?",
+            "What is a static nested class?",
+            "What are inner classes?",
+            "What is an enum and when should you use it?",
+            "What are records in Java?",
+            "What are sealed classes?",
+            "What is pattern matching for instanceof?",
+            "What is a switch expression?",
+            "What is an exception? Checked vs unchecked?",
+            "throw vs throws?",
+            "What is try-with-resources?",
+            "Can finally fail to execute?",
+            "What is garbage collection?",
+            "Stack vs heap memory?",
+            "What are GC roots?",
+            "What is a memory leak in Java?",
+            "What is class loading?",
+            "What is parent delegation in class loaders?",
+            "What is reflection?",
+            "What are annotations?",
+            "What is serialization?",
+            "What is a functional interface?",
+            "What is a lambda expression?",
+            "What is Optional and what problem does it solve?",
+            "What is the difference between Java 8, 11, 17, 21 and 25 features?",
+            "What is a virtual thread?",
+            "What is the Java Memory Model?",
+          ],
+        },
+        {
+          id: 2,
+          title: "Collections and Multithreading",
+          start: 51,
+          color: "green",
+          questions: [
+            "What is the Java Collections Framework?",
+            "List vs Set vs Map?",
+            "ArrayList vs LinkedList?",
+            "How does ArrayList grow?",
+            "Vector vs ArrayList?",
+            "What is CopyOnWriteArrayList?",
+            "HashSet vs TreeSet vs LinkedHashSet?",
+            "How does HashMap work internally?",
+            "What happens when two keys have the same hash code?",
+            "Can HashMap have null keys and values?",
+            "HashMap vs Hashtable?",
+            "HashMap vs ConcurrentHashMap?",
+            "How does ConcurrentHashMap work?",
+            "What is LinkedHashMap used for?",
+            "What is TreeMap?",
+            "Comparable vs Comparator?",
+            "Iterator vs ListIterator?",
+            "What is fail-fast iteration?",
+            "What is a Queue and a Deque?",
+            "PriorityQueue internal behavior?",
+            "What is BlockingQueue?",
+            "Stack vs Deque?",
+            "What are generics?",
+            "What is type erasure?",
+            "What are wildcards in generics?",
+            "What is a race condition?",
+            "What is a thread and how do you create one?",
+            "Runnable vs Callable?",
+            "start() vs run()?",
+            "What are thread states?",
+            "What is synchronization?",
+            "synchronized method vs synchronized block?",
+            "What is volatile?",
+            "wait(), notify() and notifyAll()?",
+            "What is deadlock and how can you prevent it?",
+          ],
+        },
+        {
+          id: 3,
+          title: "Spring Boot, Security, JPA & Hibernate",
+          start: 86,
+          color: "purple",
+          questions: [
+            "What is Spring Framework?",
+            "What is IoC?",
+            "What is Dependency Injection?",
+            "Constructor injection vs field injection?",
+            "What is a Spring bean?",
+            "Explain bean scopes.",
+            "What is component scanning?",
+            "@Component vs @Service vs @Repository?",
+            "What does @SpringBootApplication do?",
+            "How does Spring Boot auto-configuration work?",
+            "What are starter dependencies?",
+            "application.properties vs application.yml?",
+            "How do profiles work?",
+            "What is @RestController?",
+            "@Controller vs @RestController?",
+            "What is @RequestMapping?",
+            "@PathVariable vs @RequestParam vs @RequestBody?",
+            "How do you validate REST request data?",
+            "How do you handle exceptions globally?",
+            "What is ResponseEntity?",
+            "What is Spring AOP?",
+            "What is @Transactional?",
+            "Why might @Transactional not work?",
+            "Propagation in Spring transactions?",
+            "Isolation levels in database transactions?",
+            "What is Spring Data JPA?",
+            "JPA vs Hibernate?",
+            "What is an Entity?",
+            "Entity lifecycle states?",
+            "Lazy vs eager loading?",
+            "What is the N+1 query problem?",
+            "What is the first-level cache in Hibernate?",
+            "Second-level cache vs query cache?",
+            "What is dirty checking?",
+            "Optimistic vs pessimistic locking?",
+            "What is @Version?",
+            "How do you implement pagination?",
+            "How do you prevent SQL injection?",
+            "What is connection pooling?",
+            "What is Spring Security?",
+            "Authentication vs authorization?",
+            "How does JWT authentication work?",
+            "Access token vs refresh token?",
+            "What is CSRF and when does it matter?",
+            "How do you test a Spring Boot application?",
+          ],
+        },
+        {
+          id: 4,
+          title: "Microservices & Distributed Architecture",
+          start: 131,
+          color: "indigo",
+          questions: [
+            "What are microservices?",
+            "Monolith vs microservices?",
+            "What is service discovery?",
+            "What is an API Gateway?",
+            "Synchronous vs asynchronous communication?",
+            "What is a circuit breaker?",
+            "Retry pattern — when is it safe?",
+            "What is timeout and why is it important?",
+            "What is bulkhead pattern?",
+            "What is rate limiting?",
+            "What is load balancing?",
+            "What is eventual consistency?",
+            "What is the Saga pattern?",
+            "Choreography vs orchestration in Saga?",
+            "What is the Outbox pattern?",
+            "What is the Inbox pattern?",
+            "What is idempotency?",
+            "How do you manage distributed transactions?",
+            "What is distributed tracing?",
+            "Logs vs metrics vs traces?",
+            "What is correlation ID?",
+            "How do you version microservice APIs?",
+            "What is database per service?",
+            "How do services share data without joins?",
+            "What is CQRS?",
+            "What is event sourcing?",
+            "How do you secure service-to-service communication?",
+            "What is a health check?",
+            "How do you deploy microservices safely?",
+            "What is a service mesh?",
+            "How do you handle configuration and secrets?",
+            "What is backpressure?",
+            "What is graceful shutdown?",
+            "How do you handle partial failure?",
+            "What is the strangler pattern?",
+          ],
+        },
+        {
+          id: 5,
+          title: "System Design Fundamentals",
+          start: 166,
+          color: "teal",
+          questions: [
+            "What is HLD?",
+            "What is LLD?",
+            "How do you start a system-design interview?",
+            "Functional vs non-functional requirements?",
+            "What is scalability?",
+            "What is availability?",
+            "What is reliability?",
+            "What is CAP theorem?",
+            "Strong consistency vs eventual consistency?",
+            "What is ACID?",
+            "What is BASE?",
+            "SQL vs NoSQL — how do you choose?",
+            "What is database indexing?",
+            "What is database normalization?",
+            "What is denormalization?",
+            "What is sharding?",
+            "Partitioning vs sharding?",
+            "What is caching and where can it be used?",
+            "Cache-aside vs write-through?",
+            "What is cache stampede?",
+            "What is a CDN?",
+            "How do you design pagination for huge data?",
+            "How do you design idempotent REST APIs?",
+            "How do you estimate capacity?",
+            "What is p95/p99 latency?",
+            "What is a single point of failure?",
+            "What is a message queue used for?",
+            "What is a load test vs stress test?",
+            "What is disaster recovery RPO and RTO?",
+            "How do you explain trade-offs in an interview?",
+          ],
+        },
+        {
+          id: 6,
+          title: "Apache Kafka",
+          start: 196,
+          color: "orange",
+          questions: [
+            "What is Apache Kafka?",
+            "Why use Kafka?",
+            "Explain Kafka topic, partition and offset.",
+            "What is a broker?",
+            "What is a producer?",
+            "What is a consumer group?",
+            "What is a consumer offset?",
+            "What is a Kafka partition key?",
+            "What is replication factor?",
+            "What does acks=all mean?",
+            "What is ISR?",
+            "What is a Kafka rebalance?",
+            "At-most-once vs at-least-once vs exactly-once?",
+            "How do you handle duplicate Kafka messages?",
+            "How do you handle failed messages?",
+            "What is a dead-letter topic?",
+            "What is Kafka retention?",
+            "What is log compaction?",
+            "Kafka vs RabbitMQ?",
+            "Kafka vs ActiveMQ?",
+            "How do you preserve event ordering?",
+            "What is Kafka Connect?",
+            "What is Kafka Streams?",
+            "What is schema registry and why use Avro/Protobuf?",
+            "How do you monitor Kafka?",
+          ],
+        },
+        {
+          id: 7,
+          title: "RabbitMQ",
+          start: 221,
+          color: "amber",
+          questions: [
+            "What is RabbitMQ?",
+            "What is an exchange?",
+            "Explain direct exchange.",
+            "Explain topic exchange.",
+            "Explain fanout exchange.",
+            "What is a headers exchange?",
+            "What is a binding?",
+            "What is a routing key?",
+            "What is manual acknowledgment?",
+            "Auto ack vs manual ack?",
+            "What is prefetch count?",
+            "What is a durable queue?",
+            "What are publisher confirms?",
+            "What is a dead-letter exchange?",
+            "How do retries work in RabbitMQ?",
+            "What is message TTL?",
+            "What is a competing consumer pattern?",
+            "How do you ensure ordering in RabbitMQ?",
+            "RabbitMQ queue vs topic?",
+            "When would you choose RabbitMQ over Kafka?",
+          ],
+        },
+        {
+          id: 8,
+          title: "ActiveMQ and JMS",
+          start: 241,
+          color: "red",
+          questions: [
+            "What is JMS?",
+            "What is ActiveMQ?",
+            "Queue vs Topic in JMS?",
+            "What is a JMS producer?",
+            "What is a JMS consumer?",
+            "What is a JMS session?",
+            "What are JMS message types?",
+            "What is persistent vs non-persistent delivery?",
+            "What is JMS acknowledgment?",
+            "What is a transacted JMS session?",
+            "What is a durable topic subscription?",
+            "What is a message selector?",
+            "What is a dead-letter queue in ActiveMQ?",
+            "What is redelivery policy?",
+            "What is request-reply messaging?",
+            "ActiveMQ Classic vs Artemis?",
+            "How do you connect Spring Boot to ActiveMQ?",
+            "What is @JmsListener?",
+            "How do you avoid duplicate processing in JMS?",
+            "When choose ActiveMQ vs RabbitMQ vs Kafka?",
+          ],
+        },
+        {
+          id: 9,
+          title: "Generative AI & Agentic AI Fundamentals",
+          start: 261,
+          color: "pink",
+          questions: [
+            "What is Generative AI?",
+            "What is an LLM?",
+            "What is a token?",
+            "What is a context window?",
+            "What is prompt engineering?",
+            "System vs user vs developer instructions?",
+            "What is hallucination?",
+            "What is RAG?",
+            "Explain a RAG pipeline.",
+            "What are embeddings?",
+            "What is a vector database?",
+            "Chunking strategies in RAG?",
+            "What is reranking?",
+            "What is hybrid search?",
+            "What is an AI agent?",
+            "Agent vs chatbot?",
+            "What is tool/function calling?",
+            "What is an agent planning loop?",
+            "What is agent memory?",
+            "What is multi-agent architecture?",
+            "What is guardrail in GenAI?",
+            "What is prompt injection?",
+            "How do you evaluate an LLM application?",
+            "What is temperature?",
+            "How do you protect sensitive data in AI applications?",
+          ],
+        },
+        {
+          id: 10,
+          title: "Agentic AI with Java & Spring Boot",
+          start: 286,
+          color: "fuchsia",
+          questions: [
+            "How can Java/Spring Boot integrate with an LLM?",
+            "How would you design an AI service in Spring Boot?",
+            "How do you implement tool calling safely in Java?",
+            "How do you add RAG to a Spring application?",
+            "How do you handle LLM timeouts and retries?",
+            "How do you make AI tool execution idempotent?",
+            "How do you audit an AI agent?",
+            "How do you test an agent?",
+            "How do you manage model provider abstraction?",
+            "How do you stream LLM responses to a frontend?",
+            "How do you handle conversation state?",
+            "How do you prevent an agent from making unauthorized payments?",
+            "How do you implement human-in-the-loop approval?",
+            "How do you control AI cost?",
+            "How do you monitor AI quality in production?",
+            "What is MCP at a high level?",
+            "How do you secure an MCP tool server?",
+            "How do you design a fallback when the LLM is unavailable?",
+            "How do you version prompts and evaluations?",
+            "How do you decide whether a workflow needs an agent?",
+          ],
+        },
+        {
+          id: 11,
+          title: "Real-World Scenarios & HLD/LLD Problems",
+          start: 306,
+          color: "rose",
+          questions: [
+            "Design a bank account balance and transaction-history API.",
+            "Design a money transfer between two accounts.",
+            "How would you prevent double debit if a user taps Pay twice?",
+            "What if a bank transfer times out but the debit may have succeeded?",
+            "Design a payment gateway integration.",
+            "How would you process a payment webhook?",
+            "Design an e-commerce checkout flow.",
+            "What happens if payment succeeds but order confirmation fails?",
+            "Design inventory reservation for flash sales.",
+            "How would you design a product catalogue?",
+            "Design an order status notification system.",
+            "Design a shopping cart for logged-in and guest users.",
+            "Design a URL shortener.",
+            "Design a notification service for banking.",
+            "Design a file upload service.",
+            "Design an audit logging service.",
+            "Design a rate limiter for an API.",
+            "Design a real-time account balance update.",
+            "Design a transaction search service.",
+            "Design a fraud detection pipeline.",
+            "Design a loan application workflow.",
+            "Design an appointment booking system.",
+            "Design a leaderboard.",
+            "Design a chat/messaging service.",
+            "Design a news feed.",
+            "Design a ride booking service.",
+            "Design a hotel room reservation system.",
+            "Design a bank statement generation system.",
+            "Design a reconciliation system for payments.",
+            "How do you handle out-of-order events?",
+            "How do you handle poison messages?",
+            "How do you handle database deadlocks?",
+            "How do you handle a slow downstream service?",
+            "How do you scale a Spring Boot service?",
+            "How do you investigate high CPU in production?",
+            "How do you investigate memory growth?",
+            "How do you investigate API latency?",
+            "How do you design zero-downtime database migration?",
+            "How do you handle a cache outage?",
+            "How do you handle a Kafka consumer lag spike?",
+            "How do you design a secure admin portal?",
+            "How do you design multi-tenant SaaS data isolation?",
+            "How do you design a banking ledger schema?",
+            "How do you design an e-commerce order state machine?",
+            "How do you explain HLD and LLD together for a payment system?",
+          ],
+        },
+        {
+          id: 12,
+          title: "Java Coding & Problem Solving",
+          start: 351,
+          color: "violet",
+          questions: [
+            "Reverse a string without using built-in reverse methods.",
+            "Check whether a string is a palindrome.",
+            "Find duplicate characters in a string.",
+            "Find the first non-repeating character in a string.",
+            "Count the frequency of each character.",
+            "Check whether two strings are anagrams.",
+            "Reverse each word in a sentence.",
+            "Find the longest substring without repeating characters.",
+            "Find the longest palindromic substring.",
+            "Find the first repeated character.",
+            "Find the second-highest number in an array.",
+            "Find the missing number in an array from 1 to N.",
+            "Find duplicate numbers in an array.",
+            "Find two numbers whose sum equals a target.",
+            "Move all zeroes to the end of an array.",
+            "Merge two sorted arrays.",
+            "Find the intersection of two arrays.",
+            "Find the maximum subarray sum.",
+            "Rotate an array by K positions.",
+            "Find the majority element in an array.",
+            "Sort an array without using built-in sorting.",
+            "Implement binary search.",
+            "Find the kth-largest element.",
+            "Find the top K frequent elements.",
+            "Implement a stack using queues.",
+            "Implement a queue using stacks.",
+            "Check balanced parentheses.",
+            "Detect a cycle in a linked list.",
+            "Reverse a linked list.",
+            "Find the middle node of a linked list.",
+            "Merge two sorted linked lists.",
+            "Implement an LRU cache.",
+            "Implement a thread-safe singleton.",
+            "Implement producer-consumer using BlockingQueue.",
+            "Print odd and even numbers using two threads.",
+            "Print numbers in sequence using three threads.",
+            "Find employee records grouped by department using Streams.",
+            "Find the highest-paid employee in each department using Streams.",
+            "Convert a list to a map and handle duplicate keys.",
+            "Find duplicate elements using Java Streams.",
+          ],
+        },
+        {
+          id: 13,
+          title: "JavaScript Fundamentals",
+          start: 391,
+          color: "yellow",
+          questions: [
+            "What is JavaScript and how does it work in the browser?",
+            "var vs let vs const?",
+            "What is hoisting?",
+            "What is the temporal dead zone?",
+            "What are primitive and reference data types in JavaScript?",
+            "What is the difference between == and ===?",
+            "What are truthy and falsy values?",
+            "What is type coercion?",
+            "What is scope in JavaScript?",
+            "What is lexical scope?",
+            "What is a closure? Give a practical example.",
+            "What is the difference between function declaration and function expression?",
+            "Arrow function vs normal function?",
+            "How does this work in JavaScript?",
+            "What are call(), apply() and bind()?",
+            "What is a callback function?",
+            "What is callback hell and how can you avoid it?",
+            "What are Promises?",
+            "Explain Promise states.",
+            "Promise vs async/await?",
+            "What is the JavaScript event loop?",
+            "What are the call stack, task queue and microtask queue?",
+            "setTimeout vs setInterval?",
+            "What is the difference between map(), filter() and reduce()?",
+            "forEach() vs map()?",
+            "What are spread and rest operators?",
+            "What is destructuring?",
+            "What are template literals?",
+            "What are shallow copy and deep copy?",
+            "Object.freeze() vs Object.seal()?",
+            "What are prototypes and prototypal inheritance?",
+            "What is the prototype chain?",
+            "What are ES modules?",
+            "CommonJS vs ES Modules?",
+            "What are optional chaining and nullish coalescing?",
+            "What is debounce?",
+            "What is throttle?",
+            "What is event bubbling and event capturing?",
+            "What is event delegation?",
+            "How do you handle errors in asynchronous JavaScript?",
+          ],
+        },
+        {
+          id: 14,
+          title: "React.js",
+          start: 431,
+          color: "cyan",
+          questions: [
+            "What is React and why is it used?",
+            "What are the main features of React?",
+            "What is the Virtual DOM?",
+            "How does React reconciliation work?",
+            "What is the difference between Virtual DOM and Real DOM?",
+            "What is JSX?",
+            "What are components in React?",
+            "Functional components vs class components?",
+            "What are props?",
+            "What is state?",
+            "Props vs state?",
+            "What is one-way data binding?",
+            "What is conditional rendering?",
+            "How do you render lists in React?",
+            "Why are keys important in React?",
+            "What happens if you use array index as a key?",
+            "What is the component lifecycle?",
+            "Explain mounting, updating and unmounting.",
+            "What are React Hooks?",
+            "What are the rules of Hooks?",
+            "Explain useState with an example.",
+            "Explain useEffect with an example.",
+            "What is the difference between useEffect and useLayoutEffect?",
+            "How does the dependency array in useEffect work?",
+            "What causes an infinite loop in useEffect?",
+            "How do you clean up an effect?",
+            "What is useRef?",
+            "useRef vs useState?",
+            "What is useMemo?",
+            "What is useCallback?",
+            "useMemo vs useCallback?",
+            "What is React.memo?",
+            "How do you prevent unnecessary re-renders?",
+            "What is prop drilling?",
+            "How does Context API solve prop drilling?",
+            "Context API vs Redux?",
+            "What is Redux?",
+            "Explain the Redux data flow.",
+            "What are actions, reducers and the store?",
+            "What is Redux Toolkit?",
+            "What is middleware in Redux?",
+            "What is Redux Thunk?",
+            "What is Redux Saga?",
+            "How do you call REST APIs in React?",
+            "How do you handle loading, success and error states?",
+            "How do you implement authentication in React?",
+            "How do you protect private routes?",
+            "How do you handle access-token expiry and refresh?",
+            "What is React Router?",
+            "How do you pass data between components?",
+            "Controlled vs uncontrolled components?",
+            "How do you implement form validation?",
+            "How do you optimize a large React application?",
+            "What is code splitting and lazy loading?",
+            "How do you test React components?",
+          ],
+        },
+        {
+          id: 15,
+          title: "Advanced React & Frontend Performance",
+          start: 486,
+          color: "sky",
+          questions: [
+            "What is server-side rendering?",
+            "Client-side rendering vs server-side rendering?",
+            "What is hydration?",
+            "What is Next.js and how is it different from React?",
+            "What are error boundaries?",
+            "Can error boundaries catch errors in event handlers?",
+            "What are portals in React?",
+            "What are fragments?",
+            "What are higher-order components?",
+            "What are render props?",
+            "What are custom Hooks?",
+            "How do you create a reusable custom Hook?",
+            "What is the compound component pattern?",
+            "What is the container and presentational component pattern?",
+            "How do you manage global state in a large application?",
+            "How do you handle API caching on the frontend?",
+            "What is React Query or TanStack Query?",
+            "Redux vs React Query?",
+            "How do you prevent memory leaks in React?",
+            "How do you handle race conditions in API calls?",
+            "How do you implement infinite scrolling?",
+            "How do you implement pagination in React?",
+            "How do you handle large tables efficiently?",
+            "What is list virtualization?",
+            "How do you improve Core Web Vitals and frontend performance?",
+          ],
+        },
+        {
+          id: 16,
+          title: "SQL & Database Interview Questions",
+          start: 511,
+          color: "emerald",
+          questions: [
+            "What is SQL?",
+            "SQL vs MySQL vs PostgreSQL?",
+            "What are DDL, DML, DQL, DCL and TCL?",
+            "DELETE vs TRUNCATE vs DROP?",
+            "Primary key vs unique key?",
+            "Primary key vs foreign key?",
+            "What is a composite key?",
+            "What is a candidate key?",
+            "What are constraints in SQL?",
+            "What is normalization?",
+            "Explain 1NF, 2NF and 3NF.",
+            "What is BCNF?",
+            "What is denormalization?",
+            "What is an index?",
+            "Clustered vs non-clustered index?",
+            "Unique index vs normal index?",
+            "When can an index reduce performance?",
+            "What is a composite index?",
+            "What is index selectivity?",
+            "How does a database execute a SELECT query?",
+            "What is an execution plan?",
+            "How do you optimize a slow SQL query?",
+            "What is a table scan?",
+            "What is the difference between WHERE and HAVING?",
+            "GROUP BY vs ORDER BY?",
+            "INNER JOIN vs LEFT JOIN vs RIGHT JOIN vs FULL JOIN?",
+            "Self join vs cross join?",
+            "UNION vs UNION ALL?",
+            "What are aggregate functions?",
+            "What are scalar functions?",
+            "What are subqueries?",
+            "Correlated vs non-correlated subqueries?",
+            "What is a Common Table Expression (CTE)?",
+            "What are recursive CTEs?",
+            "What are window functions?",
+            "ROW_NUMBER vs RANK vs DENSE_RANK?",
+            "How do you find the second-highest salary?",
+            "How do you find duplicate records?",
+            "How do you delete duplicate records while retaining one?",
+            "How do you find employees who earn more than their manager?",
+            "How do you find the nth-highest salary?",
+            "How do you find the highest salary in each department?",
+            "How do you find departments with more than five employees?",
+            "How do you calculate a running total?",
+            "How do you fetch the latest record for each customer?",
+            "What is a transaction?",
+            "Explain ACID properties.",
+            "What are transaction isolation levels?",
+            "What are dirty reads, non-repeatable reads and phantom reads?",
+            "What is a database deadlock?",
+            "What is optimistic vs pessimistic locking?",
+            "What is a stored procedure?",
+            "What is a database trigger?",
+            "View vs materialized view?",
+            "Offset pagination vs keyset pagination?",
+          ],
+        },
+        {
+          id: 17,
+          title: "Advanced SQL & Database Design",
+          start: 566,
+          color: "lime",
+          questions: [
+            "What is a database schema?",
+            "What is the difference between schema and database?",
+            "What is a sequence?",
+            "What is auto-increment?",
+            "What is a temporary table?",
+            "What is a derived table?",
+            "What is a pivot operation?",
+            "What is the difference between CHAR and VARCHAR?",
+            "What is the difference between DATE, DATETIME and TIMESTAMP?",
+            "How should money values be stored in a database?",
+            "What is a JSON column and when would you use it?",
+            "What is partitioning in a relational database?",
+            "Range vs list vs hash partitioning?",
+            "What is replication?",
+            "Primary-replica vs multi-primary database architecture?",
+            "What is connection pooling?",
+            "What causes connection pool exhaustion?",
+            "How do you design a transaction ledger table?",
+            "How do you design audit tables?",
+            "How do you safely add a non-null column to a very large production table?",
+          ],
+        },
+        {
+          id: 18,
+          title: "Node.js",
+          start: 586,
+          color: "green",
+          questions: [
+            "What is Node.js?",
+            "Is Node.js single-threaded?",
+            "How does the Node.js event loop work?",
+            "What are the phases of the Node.js event loop?",
+            "What is libuv?",
+            "What is the difference between synchronous and asynchronous operations?",
+            "Blocking vs non-blocking I/O?",
+            "What are callbacks?",
+            "What are Promises in Node.js?",
+            "How does async/await work?",
+            "How do you handle errors in asynchronous Node.js code?",
+            "What is the difference between process.nextTick() and setImmediate()?",
+            "What are Node.js streams?",
+            "Explain readable, writable, duplex and transform streams.",
+            "What is a Buffer?",
+            "What is EventEmitter?",
+            "What are modules in Node.js?",
+            "CommonJS vs ES Modules in Node.js?",
+            "What is package.json?",
+            "package-lock.json vs package.json?",
+            "npm vs npx?",
+            "What is middleware in Express.js?",
+            "Explain the Express.js request-response lifecycle.",
+            "How do you create REST APIs using Express?",
+            "How do you implement centralized error handling in Express?",
+            "How do you validate request payloads in Node.js?",
+            "How do you implement authentication using JWT in Node.js?",
+            "How do you secure a Node.js API?",
+            "What is CORS in Express?",
+            "How do you connect Node.js to MySQL or MongoDB?",
+            "How do you manage database connections?",
+            "What is connection pooling in Node.js?",
+            "How do you handle file uploads?",
+            "How do you implement logging in Node.js?",
+            "How do you implement rate limiting?",
+            "How do you prevent SQL injection in Node.js?",
+            "How do you prevent NoSQL injection?",
+            "What is clustering in Node.js?",
+            "Worker threads vs child processes?",
+            "How do you scale a Node.js application?",
+            "How do you handle CPU-intensive tasks?",
+            "What is PM2?",
+            "How do you write unit tests in Node.js?",
+            "Jest vs Mocha?",
+            "How do you debug memory leaks in Node.js?",
+          ],
+        },
+        {
+          id: 19,
+          title: "AWS Cloud",
+          start: 631,
+          color: "orange",
+          questions: [
+            "What is cloud computing?",
+            "What is AWS and what are its main service categories?",
+            "What is an AWS Region?",
+            "What is an Availability Zone?",
+            "What is an Edge Location?",
+            "What is the difference between scalability and elasticity?",
+            "What is EC2?",
+            "What are EC2 instance types?",
+            "What is an AMI?",
+            "What is an Auto Scaling Group?",
+            "What is an Elastic Load Balancer?",
+            "Application Load Balancer vs Network Load Balancer?",
+            "What is an Elastic IP?",
+            "What is EBS?",
+            "EBS vs instance store?",
+            "What is S3?",
+            "What are S3 storage classes?",
+            "What is S3 versioning?",
+            "What is S3 lifecycle management?",
+            "How do you secure an S3 bucket?",
+            "What is IAM?",
+            "IAM user vs role vs policy?",
+            "What is the principle of least privilege?",
+            "What is an IAM trust policy?",
+            "What is AWS VPC?",
+            "Public subnet vs private subnet?",
+            "What is a route table?",
+            "Internet Gateway vs NAT Gateway?",
+            "Security Group vs Network ACL?",
+            "What is Route 53?",
+            "What is CloudFront?",
+            "What is RDS?",
+            "RDS vs DynamoDB?",
+            "What is Multi-AZ deployment in RDS?",
+            "What are read replicas?",
+            "What is DynamoDB partition key and sort key?",
+            "What is DynamoDB GSI vs LSI?",
+            "What is DynamoDB TTL?",
+            "What is AWS Lambda?",
+            "What are Lambda triggers?",
+            "What is API Gateway?",
+            "How do API Gateway and Lambda work together?",
+            "What is SQS?",
+            "Standard SQS vs FIFO SQS?",
+            "What is SNS?",
+            "SNS vs SQS?",
+            "What is EventBridge?",
+            "What is ECS?",
+            "ECS vs EKS?",
+            "What is AWS Fargate?",
+            "What is CloudWatch?",
+            "What is CloudTrail?",
+            "What is Secrets Manager?",
+            "What is Systems Manager Parameter Store?",
+            "How would you deploy a Spring Boot application on AWS?",
+          ],
+        },
+        {
+          id: 20,
+          title: "AWS Architecture, Deployment & DevOps",
+          start: 686,
+          color: "amber",
+          questions: [
+            "How would you deploy a React frontend on AWS?",
+            "How would you host a static website using S3 and CloudFront?",
+            "How would you expose a Spring Boot API securely on AWS?",
+            "How would you design a highly available application on AWS?",
+            "How would you design disaster recovery on AWS?",
+            "How do you monitor an application running on EC2?",
+            "How do you centralize application logs?",
+            "How do you configure autoscaling for a Java application?",
+            "How do you manage secrets in a Spring Boot application on AWS?",
+            "How do you connect a Lambda function to RDS securely?",
+            "How do you avoid Lambda cold-start problems?",
+            "What are Lambda concurrency limits?",
+            "How do you handle SQS retries and dead-letter queues?",
+            "How do you ensure idempotent Lambda processing?",
+            "What is AWS CodePipeline?",
+            "What is CodeBuild?",
+            "What is CodeDeploy?",
+            "What is Infrastructure as Code?",
+            "What is CloudFormation?",
+            "What is Terraform?",
+            "Docker image vs container?",
+            "What is Kubernetes?",
+            "How do readiness and liveness probes work?",
+            "How do you implement blue-green deployment?",
+            "How do you implement canary deployment?",
+          ],
+        },
+        {
+          id: 21,
+          title: "Git, CI/CD, Docker & Testing",
+          start: 711,
+          color: "slate",
+          questions: [
+            "What is Git?",
+            "Git merge vs rebase?",
+            "What is cherry-pick?",
+            "What is revert vs reset?",
+            "What is a merge conflict and how do you resolve it?",
+            "What is Git stash?",
+            "What is a pull request?",
+            "What is a CI/CD pipeline?",
+            "What are the stages of a typical CI/CD pipeline?",
+            "What is Maven?",
+            "Maven lifecycle phases?",
+            "What is the difference between compile, test, package and install?",
+            "What is a Maven dependency scope?",
+            "What is a transitive dependency?",
+            "How do you resolve dependency conflicts?",
+            "What is Docker?",
+            "What is a Dockerfile?",
+            "What is a Docker image layer?",
+            "What is Docker Compose?",
+            "How do you containerize a Spring Boot application?",
+            "Unit test vs integration test vs end-to-end test?",
+            "JUnit 4 vs JUnit 5?",
+            "Mockito mock vs spy?",
+            "What is Testcontainers?",
+            "How do you test a REST API?",
+          ],
+        },
+        {
+          id: 22,
+          title: "Project Deep-Dive & Senior-Level Discussion",
+          start: 736,
+          color: "blue",
+          questions: [
+            "Explain your current project architecture end to end.",
+            "What is your exact role and responsibility in the project?",
+            "Explain one complex feature you implemented.",
+            "Explain one production issue you resolved.",
+            "What was the most challenging technical problem you faced?",
+            "How does a request flow from React to Spring Boot and then to the database?",
+            "How do you secure communication between frontend and backend?",
+            "How do you handle authentication and authorization in your project?",
+            "How do you handle exceptions across multiple microservices?",
+            "How do you manage database transactions in your project?",
+            "How do you handle messaging failures?",
+            "How do you monitor your application in production?",
+            "How do you troubleshoot a slow API?",
+            "How did you improve application performance?",
+            "How do you handle code reviews and disagreements?",
+            "How do you mentor junior developers?",
+            "How do you estimate development effort?",
+            "How do you handle changing requirements?",
+            "Why are you looking for a job change?",
+            "Why should we hire you for a senior Java Full Stack role?",
+          ],
+        },
+        {
+          id: 23,
+          title: "Bonus — Design Patterns, Java 21+, Testing & Behavioral",
+          start: 756,
+          color: "purple",
+          questions: [
+            // SOLID & Design Patterns
+            "Explain SOLID principles with examples.",
+            "What is the Singleton design pattern? How do you implement it thread-safely?",
+            "What is the Factory pattern? When do you use it over a constructor?",
+            "What is the Builder pattern? Give a real-world use case.",
+            "What is the Observer pattern? Where is it used in Spring?",
+            "What is the Strategy pattern? Give a code example.",
+            "What is the Decorator pattern vs the Adapter pattern?",
+            "What is the Proxy pattern? How does Spring AOP use it?",
+            "What is the Template Method pattern? Give an example.",
+            "What is the Chain of Responsibility pattern? Where is it used in Spring Security?",
+            // Java 21+
+            "What is structured concurrency? How does it relate to virtual threads?",
+            "What are scoped values? How do they improve on ThreadLocal?",
+            "What causes virtual thread pinning, and how do you fix it?",
+            "What are sequenced collections (Java 21)?",
+            "What are record patterns and nested patterns (Java 21)?",
+            // Testing
+            "What is TDD? What is BDD? How do they differ?",
+            "What is the testing pyramid? How do you balance unit vs integration?",
+            "What is contract testing? What is Pact?",
+            "What is mutation testing? Why is it useful?",
+            "What is chaos engineering? How would you introduce it safely?",
+            // API & Web
+            "What are the important HTTP status codes and when to use them?",
+            "What is an idempotent HTTP method? Why does it matter?",
+            "REST vs GraphQL vs gRPC — how do you choose?",
+            "What is the Richardson Maturity Model for REST APIs?",
+            "What are the main OAuth 2.0 flows? Which one for SPA, which for server-to-server?",
+            "What is OpenID Connect (OIDC) and how does it differ from OAuth 2.0?",
+            "HTTP/1.1 vs HTTP/2 vs HTTP/3 — what are the key differences?",
+            "WebSockets vs Server-Sent Events (SSE) — when to use which?",
+            // Behavioral
+            "Tell me about yourself (structure for senior roles).",
+            "Describe a conflict with a teammate and how you resolved it.",
+            "Tell me about a production incident you led.",
+            "Describe a time you disagreed with your manager.",
+            "Why are you leaving your current role?",
+            "Where do you see yourself in 5 years?",
+            "How do you prioritize technical debt vs new features?",
+            "How do you conduct a code review that lifts the team?",
+            "How do you onboard a new team member?",
+            "Tell me about your biggest failure and what you learned.",
+          ],
+        },
+      ];
+
+      // ==================================================
+      // RENDERING
+      // ==================================================
+      const chipsContainer = document.getElementById("sectionChips");
+      const sectionsContainer = document.getElementById("sectionsContainer");
+      const sectionFilter = document.getElementById("sectionFilter");
+      const searchInput = document.getElementById("searchInput");
+      const visibleCountEl = document.getElementById("visibleCount");
+      const noResults = document.getElementById("noResults");
+      const toggleAllBtn = document.getElementById("toggleAll");
+
+      function escapeHtml(s) {
+        return String(s).replace(
+          /[&<>"']/g,
+          (m) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[m],
+        );
+      }
+
+      function pad(n) {
+        return String(n);
+      }
+
+      // Total count
+      let grandTotal = 0;
+      SECTIONS.forEach((s) => (grandTotal += s.questions.length));
+      document.querySelectorAll('header [class*="Original"]').forEach(() => {});
+
+      // Render chips + section blocks
+      SECTIONS.forEach((sec) => {
+        const first = sec.start;
+        const last = sec.start + sec.questions.length - 1;
+        const range = `${first}–${last}`;
+
+        // Chip
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.dataset.section = String(sec.id);
+        chip.className = `section-chip shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white border border-slate-200 text-[11px] sm:text-xs text-slate-700 hover:border-blue-400 hover:text-blue-700`;
+        chip.innerHTML = `
+        <span class="badge-${sec.color} inline-flex items-center justify-center w-5 h-5 rounded-full text-[10px] font-bold">${sec.id}</span>
+        <span class="font-medium whitespace-nowrap">${escapeHtml(sec.title)}</span>
+      `;
+        chip.addEventListener("click", () => {
+          if (sectionFilter.value === String(sec.id)) {
+            sectionFilter.value = "";
+          } else {
+            sectionFilter.value = String(sec.id);
+          }
+          applyFilter();
+          const target = document.getElementById(`section-${sec.id}`);
+          if (target) {
+            target.open = true;
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+        chipsContainer.appendChild(chip);
+
+        // Filter option
+        const opt = document.createElement("option");
+        opt.value = String(sec.id);
+        opt.textContent = `${sec.id}. ${sec.title}`;
+        sectionFilter.appendChild(opt);
+
+        // Section block
+        const det = document.createElement("details");
+        det.id = `section-${sec.id}`;
+        det.dataset.section = String(sec.id);
+        det.open = true;
+        det.className =
+          "bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm";
+
+        det.innerHTML = `
+        <summary class="flex items-center justify-between gap-2 sm:gap-3 p-3 sm:p-4 cursor-pointer hover:bg-slate-50 select-none">
+          <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+            <span class="badge-${sec.color} shrink-0 inline-flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 rounded-lg text-[13px] sm:text-sm font-extrabold">${sec.id}</span>
+            <div class="min-w-0">
+              <h2 class="text-[13px] sm:text-base font-bold text-slate-900 truncate">${escapeHtml(sec.title)}</h2>
+              <p class="text-[10px] sm:text-xs text-slate-500 truncate">
+                Q${range} · <span class="sec-count">${sec.questions.length}</span> shown
+              </p>
+            </div>
+          </div>
+          <svg class="chevron shrink-0 h-4 w-4 sm:h-5 sm:w-5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+          </svg>
+        </summary>
+        <ol class="border-t border-slate-100 divide-y divide-slate-100"></ol>
+      `;
+
+        const ol = det.querySelector("ol");
+        sec.questions.forEach((q, idx) => {
+          const num = sec.start + idx;
+          const li = document.createElement("li");
+          li.className =
+            "question-row flex items-start gap-2 sm:gap-3 px-2.5 sm:px-4 py-2";
+          li.dataset.q = q.toLowerCase();
+          li.innerHTML = `
+          <span class="badge-${sec.color} shrink-0 inline-flex items-center justify-center w-8 sm:w-9 h-5 sm:h-6 rounded text-[9px] sm:text-[10px] font-bold num">${pad(num)}</span>
+          <span class="text-[12.5px] sm:text-sm text-slate-700 leading-relaxed flex-1 min-w-0">${escapeHtml(q)}</span>
+        `;
+          ol.appendChild(li);
+        });
+
+        sectionsContainer.appendChild(det);
+      });
+
+      // ==================================================
+      // FILTER / SEARCH
+      // ==================================================
+      let debounceTimer = null;
+
+      function applyFilter() {
+        const query = searchInput.value.trim().toLowerCase();
+        const secVal = sectionFilter.value;
+        let totalVisible = 0;
+
+        document.querySelectorAll("details[data-section]").forEach((det) => {
+          const sid = det.dataset.section;
+          const secMatch = !secVal || secVal === sid;
+          let visibleInSec = 0;
+
+          det.querySelectorAll("li[data-q]").forEach((li) => {
+            const match = secMatch && (!query || li.dataset.q.includes(query));
+            li.style.display = match ? "" : "none";
+            if (match) visibleInSec++;
+          });
+
+          const countEl = det.querySelector(".sec-count");
+          if (countEl) countEl.textContent = visibleInSec;
+
+          if (visibleInSec > 0) {
+            det.style.display = "";
+            totalVisible += visibleInSec;
+            if (query || secVal) det.open = true;
+          } else {
+            det.style.display = "none";
+          }
+        });
+
+        visibleCountEl.textContent = totalVisible;
+        noResults.classList.toggle("hidden", totalVisible > 0);
+
+        // Chip active state
+        document.querySelectorAll(".section-chip").forEach((c) => {
+          c.classList.toggle("active", secVal === c.dataset.section);
+        });
+      }
+
+      searchInput.addEventListener("input", () => {
+        clearTimeout(debounceTimer);
+        debounceTimer = setTimeout(applyFilter, 120);
+      });
+
+      sectionFilter.addEventListener("change", applyFilter);
+
+      // ==================================================
+      // EXPAND / COLLAPSE ALL
+      // ==================================================
+      let allExpanded = true;
+      toggleAllBtn.addEventListener("click", () => {
+        const allDetails = document.querySelectorAll("details[data-section]");
+        const visibleOnes = Array.from(allDetails).filter(
+          (d) => d.style.display !== "none",
+        );
+        const anyOpen = visibleOnes.some((d) => d.open);
+
+        visibleOnes.forEach((d) => (d.open = !anyOpen));
+        allExpanded = !anyOpen;
+        toggleAllBtn.textContent = allExpanded ? "Collapse" : "Expand";
+      });
+
+      // ==================================================
+      // KEYBOARD: "/" to focus search
+      // ==================================================
+      document.addEventListener("keydown", (e) => {
+        const tag = document.activeElement.tagName;
+        if (
+          e.key === "/" &&
+          tag !== "INPUT" &&
+          tag !== "TEXTAREA" &&
+          tag !== "SELECT"
+        ) {
+          e.preventDefault();
+          searchInput.focus();
+          searchInput.select();
+        }
+        if (e.key === "Escape" && document.activeElement === searchInput) {
+          resetSearch();
+        }
+      });
+
+      function resetSearch() {
+        searchInput.value = "";
+        sectionFilter.value = "";
+        applyFilter();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      window.resetSearch = resetSearch;
+
+      // Init
+      applyFilter();
+    </script>
+  </body>
+</html>
